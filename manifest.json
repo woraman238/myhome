@@ -1,0 +1,12 @@
+{
+  "name": "บ้านเรา · Family Money",
+  "short_name": "บ้านเรา",
+  "description": "จัดการเงินในบ้านกับแฟน หารค่าใช้จ่าย เคลียร์ยอดโอน ของใช้ในบ้าน เงินเก็บ และเป้าหมายร่วมกัน",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f4f7f6",
+  "theme_color": "#0f766e",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
